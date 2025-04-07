@@ -1,10 +1,29 @@
-doctype html 
-html 
-  head 
-    meta(charset="UTF-8")
-    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+extends ../layouts/account.pug
+
+block title 
     title Đăng nhập
-    script(src="https://kit.fontawesome.com/6aac58368b.js" crossorigin="anonymous")
-    link(rel="stylesheet", href="assets/css/style.css")
-  body 
-    h1 Trang đăng nhập
+block main
+    .page-account 
+        .form-account 
+            h2.inner-title Đăng nhập 
+            p.inner-desc Vui lòng nhập email và mật khẩu để tiếp tục
+
+            form.inner-form
+                .inner-group 
+                    label(for="email") Email 
+                    input(type="email" name="email" placeholder="Ví dụ: levana@gmail.com" class="inner-control" id="email")
+                .inner-group 
+                    label(for="password") Mật khẩu 
+                    input(type="password" name="password" class="inner-control" id="password")
+                .inner-meta 
+                    .inner-confirm
+                        input(type="checkbox" name="rememberPass" id="remember-Password"
+                        class="inner-check") 
+                        label(for="remember-Password" class="inner-label") Nhớ mật khẩu
+                    a(href="#" class="inner-forgot-password") Quên mật khẩu?
+                button.inner-button Đăng Nhập
+            .inner-more 
+                span Bạn chưa có tài khoản?   
+                a(href="#") Tạo tài khoản
+
+    
