@@ -587,3 +587,214 @@ input {
   background-color: rgb(239, 56, 38,0.2);
 }
 /* Badge */
+
+/* Section-4 */
+.section-4{
+  margin-bottom: 15px;
+}
+.section-4 .inner-wrap{
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid #D5D5D5;
+  background-color: #fff;
+  border-radius: 14px;
+}
+.section-4 .inner-item{
+  padding: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border-right: 1px solid #D5D5D5;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+}
+.section-4 .inner-item:last-child{
+  border-right: 0;
+}
+.section-4 .inner-item i{
+  font-size: 22px;
+}
+.section-4 .inner-item select,
+.section-4 .inner-item input[type="date"] {
+  border: 0;
+  outline: none;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-text);
+  cursor: pointer;
+}
+.section-4 .inner-item input[type="date"]{
+  width: 110px;
+}
+.section-4 .inner-item.inner-reset{
+  color:#EA0234;
+  cursor: pointer;
+}
+.section-4 .inner-item.inner-reset i{
+  font-size: 15px;
+}
+/* Section-4 */
+
+
+/* Section-5 */
+.section-5 {
+  margin-bottom: 30px;
+}
+
+.section-5 .inner-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.section-5 .inner-change-status {
+  display: inline-flex;
+  flex-wrap: wrap;
+  border: 1px solid #D5D5D5;
+  background-color: #fff;
+  border-radius: 14px;
+}
+
+.section-5 .inner-change-status .inner-item {
+  padding: 24px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  border-right: 1px solid #D5D5D5;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.section-5 .inner-change-status .inner-item:last-child {
+  border-right: 0;
+}
+
+.section-5 .inner-change-status .inner-item select {
+  border: 0;
+  outline: none;
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.section-5 .inner-change-status .inner-item button {
+  background-color: transparent;
+  border: 0;
+  font-weight: 600;
+  font-size: 14px;
+  color: #EA0234;
+  cursor: pointer;
+}
+.section-5 .inner-search{
+  border: 1px solid #E2E2E2;
+  background-color: #fff;
+  display: inline-flex;
+  gap: 15px;
+  width: 366px;
+  align-items: center;
+  padding: 24px;
+  border-radius: 14px;
+}
+.section-5 .inner-search i {
+  font-size: 20px;
+}
+.section-5 .inner-search input{
+  font-size: 14px;
+  font-weight: 700;
+  flex: 1;
+  border: 0;
+  outline: none;
+  color: var(--color-text);
+}
+.section-5 .inner-search input::placeholder{
+  color: #979797;
+}
+.section-5 .inner-button-create a{
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #fff;
+  border-radius: 14px;
+  padding: 24px 50px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Section-5 */
+
+/* Section-6 */
+.section-6{
+  margin-bottom: 15px;
+}
+.section-6 
+/* Section-6 */
+
+
+/* Table 2 */
+.table-2 table{
+  background-color: #fff;
+  border: 1px solid #B9B9B9;
+  border-radius: 14px;
+  width: 100%;
+  overflow: hidden;
+}
+.table-2 table thead tr th{
+  background-color: #FCFDFD;
+  border-bottom: 1px solid #D5D5D5;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--color-text);
+  text-align: left;
+}
+.table-2 table .inner-center{
+  text-align: center;
+}
+
+.table-2 table .inner-check{
+  width: 20px;
+  height: 20px;
+}
+.table-2 table tbody tr td{
+  padding: 8px 15px;
+  border-bottom: 1px solid rgb(151, 151, 151,0.6);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text);
+}
+.table-2 table tbody tr:last-child td{
+  border-bottom: 0;
+}
+.table-2 table tbody tr td .inner-avatar{
+  width: 60px;
+  height: 60px;
+  border-radius: 60px;
+  object-fit: cover;
+}
+.table-2 table tbody tr td .inner-time{
+  font-size: 12px;
+}
+.table-2 table tbody tr td .inner-buttons{
+  background-color: #FAFBFD;
+  border: 1px solid #D5D5D5;
+  display: inline-flex;
+  border-radius: 8px;
+}
+.table-2 table tbody tr td .inner-buttons a{
+  display: inline-block;
+  padding: 8.5px 16.5px;
+  border-right: 1px solid #D5D5D5;
+  font-size: 15px;
+}
+.table-2 table tbody tr td .inner-buttons a:last-child{
+  border-right: 0;
+}
+.table-2 table tbody tr td .inner-buttons a.inner-edit{
+  color: rgb(0, 0, 0,0.6);
+}
+.table-2 table tbody tr td .inner-buttons a.inner-delete{
+  color: #EF3826;
+}
+/* Table 2 */
