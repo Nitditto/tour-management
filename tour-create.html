@@ -1,0 +1,193 @@
+<!DOCTYPE html >
+<html> 
+  <head> 
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Tạo tour</title>
+    <script src="https://kit.fontawesome.com/6aac58368b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/style.css"/>
+  </head>
+  <body> 
+    <header class="header"> 
+      <div class="inner-logo"> <a href="#"><span>28</span><span>Admin </span></a></div>
+      <div class="inner-wrap"> 
+        <div class="inner-notify"><img src="assets/images/icon-bell.svg"/><span>6</span></div>
+        <div class="inner-acount"> 
+          <div class="inner-avatar"> <img src="assets/images/avatar.jpg"/></div>
+          <div class="inner-text"> 
+            <div class="inner-name">Le Van A </div>
+            <div class="inner-role">Admin   </div>
+          </div>
+        </div>
+        <button class="inner-button-menu">
+           <i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+    <nav class="sider"> 
+      <ul class="inner-menu"> 
+        <li> <a class="active" href="#"><i class="fa-solid fa-gauge-high"></i>Tổng quan</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-list"></i>Quản lý tour</a></li>
+        <li> <a href="#"><i class="fa-solid fa-list-check"></i>Quản lý đơn hàng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Quản lý người dùng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user-group"></i>Thông tin liên hệ</a></li>
+      </ul>
+      <hr/>
+      <ul class="inner-menu"> 
+        <li> <a href="#"><i class="fa-solid fa-gear"></i>Cài đặt chung</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Thông tin cá nhân</a></li>
+        <li> <a class="inner-logout" href="#"><i class="fa-solid fa-power-off"></i>Đăng xuất</a></li>
+      </ul>
+    </nav>
+    <main class="main"> 
+      <h1 class="box-title">Tạo tour</h1>
+      <div class="section-8"> 
+        <form action="">
+          <div class="inner-group"> 
+            <label class="inner-label" for="name">Tên tour </label>
+            <input type="text" name="name" id="name"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="category">Danh mục </label>
+            <select name="category" id="category"> 
+              <option value="">-- Chọn danh mục --</option>
+              <option value="">Danh mục 1   </option>
+              <option value="">Danh mục 2   </option>
+            </select>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="position">Vị trí </label>
+            <input type="text" name="position" id="position"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="status">Trạng thái</label>
+            <select name="status" id="status"> 
+              <option value="">Hoạt động</option>
+              <option value="">Tạm dừng </option>
+            </select>
+          </div>
+          <div class="inner-group inner-two-col">
+            <label class="inner-label" for="avatar">Ảnh đại diện</label>
+            <input type="file" name="avatar" id="avatar" accept="image/*"/>
+          </div>
+          <div class="inner-group">
+            <label class="inner-label">Giá cũ</label>
+            <div class="inner-input-list"> 
+              <div class="inner-input-item"> 
+                <label for="priceAdult">Người lớn </label>
+                <input type="number" name="priceAdult" id="priceAdult"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="priceChildren">Trẻ em</label>
+                <input type="number" name="priceChildren" id="priceChildren"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="priceBaby">Em bé</label>
+                <input type="number" name="priceBaby" id="priceBaby"/>
+              </div>
+            </div>
+          </div>
+          <div class="inner-group">
+            <label class="inner-label">Giá mới</label>
+            <div class="inner-input-list"> 
+              <div class="inner-input-item"> 
+                <label for="priceNewAdult">Người lớn </label>
+                <input type="number" name="priceNewAdult" id="priceNewAdult"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="priceNewChildren">Trẻ em</label>
+                <input type="number" name="priceNewChildren" id="priceNewChildren"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="priceNewBaby">Em bé</label>
+                <input type="number" name="priceNewBaby" id="priceNewBaby"/>
+              </div>
+            </div>
+          </div>
+          <div class="inner-group">
+            <label class="inner-label">Còn lại</label>
+            <div class="inner-input-list"> 
+              <div class="inner-input-item"> 
+                <label for="stockAdult">Người lớn </label>
+                <input type="number" name="stockAdult" id="stockAdult"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="stockChildren">Trẻ em</label>
+                <input type="number" name="stockChildren" id="stockChildren"/>
+              </div>
+              <div class="inner-input-item"> 
+                <label for="stockBaby">Em bé</label>
+                <input type="number" name="stockBaby" id="stockBaby"/>
+              </div>
+            </div>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label">Những địa điểm có tour</label>
+            <div class="inner-checkbox-list">
+              <div class="inner-checkbox-item">
+                <input type="checkbox" id="location-1" name="locations" value="1"/>
+                <label for="location-1">Hà Nội</label>
+              </div>
+              <div class="inner-checkbox-item">
+                <input type="checkbox" id="location-2" name="locations" value="2"/>
+                <label for="location-2">Đà Nẵng </label>
+              </div>
+              <div class="inner-checkbox-item">
+                <input type="checkbox" id="location-3" name="locations" value="3"/>
+                <label for="location-3">Nha Trang</label>
+              </div>
+              <div class="inner-checkbox-item">
+                <input type="checkbox" id="location-4" name="locations" value="4"/>
+                <label for="location-4">Hồ Chí Minh</label>
+              </div>
+            </div>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="time">Thời gian</label>
+            <input type="text" name="time" id="time"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="vehicle">Phương tiện </label>
+            <input type="text" name="vehicle" id="vehicle"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="departureDate">Ngày khởi hành</label>
+            <input type="date" name="departureDate" id="departureDate"/>
+          </div>
+          <div class="inner-group inner-two-col"> 
+            <label class="inner-label" for="information">Thông tin tour</label>
+            <textarea name="information" id="information"> </textarea>
+          </div>
+          <div class="inner-group inner-two-col"> 
+            <label class="inner-label" for="information">Lịch trình tour</label>
+            <div class="inner-shedule">
+              <div class="inner-schedule-list"> 
+                <div class="inner-schedule-item">
+                  <div class="inner-schedule-head"> <span class="inner-schedule-button inner-move"><i class="fa-solid fa-up-down-left-right"></i></span>
+                    <input type="text"/><span class="inner-schedule-button inner-remove"><i class="fa-solid fa-trash-can"></i></span><span class="inner-schedule-button inner-more"><i class="fa-solid fa-angle-down"></i></span>
+                  </div>
+                  <div class="inner-schedule-body">
+                    <textarea> </textarea>
+                  </div>
+                </div>
+                <div class="inner-schedule-item">
+                  <div class="inner-schedule-head"> <span class="inner-schedule-button inner-move"><i class="fa-solid fa-up-down-left-right"></i></span>
+                    <input type="text"/><span class="inner-schedule-button inner-remove"><i class="fa-solid fa-trash-can"></i></span><span class="inner-schedule-button inner-more"><i class="fa-solid fa-angle-down"></i></span>
+                  </div>
+                  <div class="inner-schedule-body">
+                    <textarea> </textarea>
+                  </div>
+                </div>
+              </div>
+              <div class="inner-schedule-create"> + Thêm lich trình</div>
+            </div>
+          </div>
+          <div class="inner-button inner-two-col">
+            <button>Tạo mới</button>
+          </div>
+        </form>
+        <div class="inner-back"> <a href="#">Quay lại danh sách </a></div>
+      </div>
+    </main>
+  </body>
+</html>

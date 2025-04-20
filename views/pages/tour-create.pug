@@ -1,0 +1,126 @@
+extends ../layouts/default.pug
+
+block title 
+    title Tạo tour
+block main 
+    h1.box-title Tạo tour
+
+    //- Section-8 
+    .section-8 
+      form(action="")
+        .inner-group 
+            label(class="inner-label" for="name") Tên tour 
+            input(type="text", name="name" id='name')
+        .inner-group 
+            label(class="inner-label" for="category") Danh mục 
+            select(name="category" id='category') 
+                option(value="") -- Chọn danh mục --
+                option(value="") Danh mục 1   
+                option(value="") Danh mục 2   
+        .inner-group 
+            label(class="inner-label" for="position") Vị trí 
+            input(type="text" name="position" id='position') 
+        .inner-group 
+            label(class="inner-label" for="status") Trạng thái
+            select(name="status" id='status') 
+                option(value="") Hoạt động
+                option(value="") Tạm dừng 
+        .inner-group.inner-two-col
+            label(class="inner-label" for="avatar") Ảnh đại diện
+            input(type="file" name="avatar" id='avatar' accept="image/*") 
+        .inner-group
+            label(class="inner-label" ) Giá cũ
+            .inner-input-list 
+              .inner-input-item 
+                label(for="priceAdult") Người lớn 
+                input(type="number" name="priceAdult" id="priceAdult") 
+              .inner-input-item 
+                label(for="priceChildren") Trẻ em
+                input(type="number" name="priceChildren" id="priceChildren") 
+              .inner-input-item 
+                label(for="priceBaby") Em bé
+                input(type="number" name="priceBaby" id="priceBaby")
+        .inner-group
+            label(class="inner-label" ) Giá mới
+            .inner-input-list 
+              .inner-input-item 
+                label(for="priceNewAdult") Người lớn 
+                input(type="number" name="priceNewAdult" id="priceNewAdult") 
+              .inner-input-item 
+                label(for="priceNewChildren") Trẻ em
+                input(type="number" name="priceNewChildren" id="priceNewChildren") 
+              .inner-input-item 
+                label(for="priceNewBaby") Em bé
+                input(type="number" name="priceNewBaby" id="priceNewBaby")
+        .inner-group
+            label(class="inner-label" ) Còn lại
+            .inner-input-list 
+              .inner-input-item 
+                label(for="stockAdult") Người lớn 
+                input(type="number" name="stockAdult" id="stockAdult") 
+              .inner-input-item 
+                label(for="stockChildren") Trẻ em
+                input(type="number" name="stockChildren" id="stockChildren") 
+              .inner-input-item 
+                label(for="stockBaby") Em bé
+                input(type="number" name="stockBaby" id="stockBaby")
+        .inner-group 
+            label(class="inner-label") Những địa điểm có tour
+            .inner-checkbox-list
+              .inner-checkbox-item
+                input(type="checkbox" id="location-1" name="locations" value="1")
+                label(for="location-1") Hà Nội
+              .inner-checkbox-item
+                input(type="checkbox" id="location-2" name="locations" value="2")
+                label(for="location-2") Đà Nẵng 
+              .inner-checkbox-item
+                input(type="checkbox" id="location-3" name="locations" value="3")
+                label(for="location-3") Nha Trang
+              .inner-checkbox-item
+                input(type="checkbox" id="location-4" name="locations" value="4")
+                label(for="location-4") Hồ Chí Minh
+        .inner-group 
+            label(class="inner-label" for="time") Thời gian
+            input(type="text" name="time" id='time') 
+        .inner-group 
+            label(class="inner-label" for="vehicle") Phương tiện 
+            input(type="text" name="vehicle" id='vehicle') 
+        .inner-group 
+            label(class="inner-label" for="departureDate") Ngày khởi hành
+            input(type="date" name="departureDate" id='departureDate') 
+        .inner-group.inner-two-col 
+            label(class="inner-label" for="information") Thông tin tour
+            textarea(name="information" id='information') 
+        .inner-group.inner-two-col 
+            label(class="inner-label" for="information") Lịch trình tour
+            .inner-shedule
+              .inner-schedule-list 
+                .inner-schedule-item
+                  .inner-schedule-head 
+                    span.inner-schedule-button.inner-move
+                      <i class="fa-solid fa-up-down-left-right"></i>
+                    input(type="text")
+                    span.inner-schedule-button.inner-remove
+                      <i class="fa-solid fa-trash-can"></i>
+                    span.inner-schedule-button.inner-more
+                      <i class="fa-solid fa-angle-down"></i>
+                  .inner-schedule-body
+                    textarea 
+                .inner-schedule-item
+                  .inner-schedule-head 
+                    span.inner-schedule-button.inner-move
+                      <i class="fa-solid fa-up-down-left-right"></i>
+                    input(type="text")
+                    span.inner-schedule-button.inner-remove
+                      <i class="fa-solid fa-trash-can"></i>
+                    span.inner-schedule-button.inner-more
+                      <i class="fa-solid fa-angle-down"></i>
+                  .inner-schedule-body
+                    textarea 
+              div.inner-schedule-create  + Thêm lich trình
+              
+        .inner-button.inner-two-col
+            button Tạo mới
+      .inner-back 
+        a(href="#") Quay lại danh sách 
+    //- Section-8 
