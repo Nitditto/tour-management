@@ -1,0 +1,81 @@
+<!DOCTYPE html >
+<html> 
+  <head> 
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Thông tin website</title>
+    <script src="https://kit.fontawesome.com/6aac58368b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/style.css"/>
+  </head>
+  <body> 
+    <header class="header"> 
+      <div class="inner-logo"> <a href="#"><span>28</span><span>Admin </span></a></div>
+      <div class="inner-wrap"> 
+        <div class="inner-notify"><img src="assets/images/icon-bell.svg"/><span>6</span></div>
+        <div class="inner-acount"> 
+          <div class="inner-avatar"> <img src="assets/images/avatar.jpg"/></div>
+          <div class="inner-text"> 
+            <div class="inner-name">Le Van A </div>
+            <div class="inner-role">Admin   </div>
+          </div>
+        </div>
+        <button class="inner-button-menu">
+           <i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+    <nav class="sider"> 
+      <ul class="inner-menu"> 
+        <li> <a class="active" href="#"><i class="fa-solid fa-gauge-high"></i>Tổng quan</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-list"></i>Quản lý tour</a></li>
+        <li> <a href="#"><i class="fa-solid fa-list-check"></i>Quản lý đơn hàng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Quản lý người dùng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user-group"></i>Thông tin liên hệ</a></li>
+      </ul>
+      <hr/>
+      <ul class="inner-menu"> 
+        <li> <a href="#"><i class="fa-solid fa-gear"></i>Cài đặt chung</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Thông tin cá nhân</a></li>
+        <li> <a class="inner-logout" href="#"><i class="fa-solid fa-power-off"></i>Đăng xuất</a></li>
+      </ul>
+    </nav>
+    <main class="main"> 
+      <h1 class="box-title">Thông tin website</h1>
+      <div class="section-8"> 
+        <form action="">
+          <div class="inner-group"> 
+            <label class="inner-label" for="websiteName">Tên website  </label>
+            <input type="text" name="websiteName" id="websiteName"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="phone">Số điện thoại  </label>
+            <input type="text" name="phone" id="phone"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="email">Email </label>
+            <input type="email" name="email" id="email"/>
+          </div>
+          <div class="inner-group"> 
+            <label class="inner-label" for="address">Địa chỉ  </label>
+            <input type="text" name="address" id="address"/>
+          </div>
+          <div class="inner-group">
+            <label class="inner-label" for="logo">Logo</label>
+            <input type="file" name="logo" id="logo" accept="image/*"/>
+          </div>
+          <div class="inner-group">
+            <label class="inner-label" for="favicon">Favicon</label>
+            <input type="file" name="favicon" id="favicon" accept="image/*"/>
+          </div>
+          <div class="inner-button inner-two-col">
+            <button>Cập nhật</button>
+          </div>
+        </form>
+        <div class="inner-back"> <a href="#">Quay lại danh sách </a></div>
+      </div>
+    </main>
+    <div class="gtranslate_wrapper"></div>
+    <script src="assets/js/script.js"></script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer="defer"></script>
+  </body>
+</html>

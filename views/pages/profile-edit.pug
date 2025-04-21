@@ -1,0 +1,36 @@
+extends ../layouts/default.pug
+
+block title 
+    title Thông tin cá nhân
+block main 
+    h1.box-title Thông tin cá nhân
+
+    //- Section-8 
+    .section-8 
+      form(action="")
+        .inner-group 
+            label(class="inner-label" for="fullName") Họ tên
+            input(type="text", name="fullName" id='fullName')
+        .inner-group 
+            label(class="inner-label" for="email") Email
+            input(type="email", name="email" id='email')
+        .inner-group 
+            label(class="inner-label" for="phone") Số điện thoại
+            input(type="text", name="phone" id='phone')
+        .inner-group 
+            label(class="inner-label" for="positionCompany") Chức vụ
+            input(type="text", name="positionCompany" id='positionCompany')
+        .inner-group 
+            label(class="inner-label" for="role") Nhóm quyền 
+            input(type="text", name="role" id="role" value="Quản trị viên" readonly)
+            select(name="role" id='role') 
+                option(value="") Quản trị viên
+                option(value="") Quản lý sản phẩm
+        .inner-group.inner-two-col
+            label(class="inner-label" for="avatar") Ảnh đại diện
+            input(type="file" name="avatar" id='avatar' accept="image/*")
+        .inner-button.inner-two-col
+            button Cập nhật
+      .inner-back 
+        a(href="#") Đổi mật khẩu
+    //- Section-8 

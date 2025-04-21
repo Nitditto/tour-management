@@ -1,0 +1,142 @@
+<!DOCTYPE html >
+<html> 
+  <head> 
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Quản lý người dùng</title>
+    <script src="https://kit.fontawesome.com/6aac58368b.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/style.css"/>
+  </head>
+  <body> 
+    <header class="header"> 
+      <div class="inner-logo"> <a href="#"><span>28</span><span>Admin </span></a></div>
+      <div class="inner-wrap"> 
+        <div class="inner-notify"><img src="assets/images/icon-bell.svg"/><span>6</span></div>
+        <div class="inner-acount"> 
+          <div class="inner-avatar"> <img src="assets/images/avatar.jpg"/></div>
+          <div class="inner-text"> 
+            <div class="inner-name">Le Van A </div>
+            <div class="inner-role">Admin   </div>
+          </div>
+        </div>
+        <button class="inner-button-menu">
+           <i class="fa-solid fa-bars"></i></button>
+      </div>
+    </header>
+    <nav class="sider"> 
+      <ul class="inner-menu"> 
+        <li> <a class="active" href="#"><i class="fa-solid fa-gauge-high"></i>Tổng quan</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục</a></li>
+        <li> <a href="#"><i class="fa-solid fa-table-list"></i>Quản lý tour</a></li>
+        <li> <a href="#"><i class="fa-solid fa-list-check"></i>Quản lý đơn hàng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Quản lý người dùng</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user-group"></i>Thông tin liên hệ</a></li>
+      </ul>
+      <hr/>
+      <ul class="inner-menu"> 
+        <li> <a href="#"><i class="fa-solid fa-gear"></i>Cài đặt chung</a></li>
+        <li> <a href="#"><i class="fa-solid fa-user"></i>Thông tin cá nhân</a></li>
+        <li> <a class="inner-logout" href="#"><i class="fa-solid fa-power-off"></i>Đăng xuất</a></li>
+      </ul>
+    </nav>
+    <main class="main"> 
+      <h1 class="box-title">Quản lý người dùng</h1>
+      <div class="section-4"> 
+        <div class="inner-wrap"> 
+          <div class="inner-item inner-label"><i class="fa-solid fa-filter"></i> Bộ lọc</div>
+          <div class="inner-item"> 
+            <select>
+              <option value="">Trạng thái </option>
+              <option value="">Hoạt động </option>
+              <option value="">Tạm dừng </option>
+            </select>
+          </div>
+          <div class="inner-item inner-date">
+            <input type="date"/><span>-</span>
+            <input type="date"/>
+          </div>
+          <div class="inner-item"> 
+            <select>
+              <option value="">Nhóm quyền</option>
+              <option value="">Quản trị viên</option>
+              <option value="">Quản lí sản phẩm</option>
+            </select>
+          </div>
+          <div class="inner-item inner-reset"><i class="fa-solid fa-arrow-rotate-left"></i> Xóa bộ lọc</div>
+        </div>
+      </div>
+      <div class="section-5"> 
+        <div class="inner-wrap"> 
+          <div class="inner-change-status"> 
+            <div class="inner-item"> 
+              <select>
+                <option value="">-- Hành động --</option>
+                <option value="">Hoạt động</option>
+                <option value="">Tạm dừng </option>
+                <option value="">Xóa</option>
+              </select>
+            </div>
+            <div class="inner-item"> 
+              <button>Áp dụng</button>
+            </div>
+          </div>
+          <div class="inner-search">
+             <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="Tìm kiếm"/>
+          </div>
+          <div class="inner-button-create"> <a href="#">+ Tạo mới</a></div>
+        </div>
+      </div>
+      <div class="section-6"> 
+        <div class="table-2"> 
+          <table> 
+            <thead> 
+              <tr> 
+                <th> 
+                  <input class="inner-check" type="checkbox"/>
+                </th>
+                <th>Họ tên</th>
+                <th class="inner-center">Ảnh đại diện</th>
+                <th>Email</th>
+                <th>Số điện thoại</th>
+                <th>Nhóm quyền </th>
+                <th>Chức vụ</th>
+                <th class="inner-center">Trạng thái</th>
+                <th>Hành động</th>
+              </tr>
+            </thead>
+            <tbody> 
+              <tr> 
+                <td> 
+                  <input class="inner-check" type="checkbox"/>
+                </td>
+                <td>Lê Văn A</td>
+                <td class="inner-center"> <img class="inner-avatar" src="assets/images/avatar.jpg"/></td>
+                <td>levana@gmail.com</td>
+                <td>0947354087</td>
+                <td>Quản trị viên</td>
+                <td>Giám đốc</td>
+                <td class="inner-center"> 
+                  <div class="badge badge-green">Hoạt động</div>
+                </td>
+                <td> 
+                  <div class="inner-buttons"><a class="inner-edit" href="#"><i class="fa-solid fa-pen-to-square"></i></a><a class="inner-delete" href="#"><i class="fa-regular fa-trash-can"></i></a></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="section-7"> <span class="inner-label">Hiển thị 1 - 9 của 78</span>
+        <select class="inner-pagination">
+          <option value="">Trang 1 </option>
+          <option value="">Trang 2</option>
+          <option value="">Trang 3</option>
+        </select>
+      </div>
+    </main>
+    <div class="gtranslate_wrapper"></div>
+    <script src="assets/js/script.js"></script>
+    <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer="defer"></script>
+  </body>
+</html>

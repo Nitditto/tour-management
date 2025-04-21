@@ -785,7 +785,11 @@ input,select,textarea {
 .table-2 table .inner-center{
   text-align: center;
 }
-
+.table-2 .inner-code{
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--color-primary);
+}
 .table-2 table .inner-check{
   width: 20px;
   height: 20px;
@@ -829,6 +833,41 @@ input,select,textarea {
 }
 .table-2 table tbody tr td .inner-buttons a.inner-delete{
   color: #EF3826;
+}
+.table-2 .inner-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.table-2 .inner-list .inner-item{
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+.table-2 .inner-list .inner-item .inner-image{
+  width: 76px;
+  height: 76px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.table-2 .inner-list .inner-item .inner-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.table-2 .inner-list .inner-item .inner-content .inner-name{
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--color-text);
+  margin-bottom: 3px;
+}
+.table-2 .inner-list .inner-item .inner-content .inner-quantity{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-weight: 600;
+  font-size: 12px;
+  color: var(--color-text);
 }
 /* Table 2 */
 
@@ -1036,6 +1075,52 @@ input,select,textarea {
 .section-8 form .inner-schedule-create:hover{
   opacity: 1;
 }
+
+
+.section-8 form .inner-order-list{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.section-8 form .inner-order-list .inner-order-item {
+  display: flex;
+  gap: 12px;
+}
+.section-8 form .inner-order-item .inner-order-image {
+  border-radius: 6px;
+  width: 115px;
+  height: 115px;
+  overflow: hidden;
+}
+.section-8 form .inner-order-item .inner-order-image img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section-8 form .inner-order-content{
+  flex: 1;
+}
+.section-8 form .inner-order-name{
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.section-8 form .inner-order-text{
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-top: 3px;
+}
+.section-8 form .inner-order-total{
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+.section-8 form .inner-order-price{
+  font-weight: 700;
+  color: #EF3826;
+}
+
 @media (max-width:767.98px){
   .section-8 {
     padding: 20px;
@@ -1059,4 +1144,107 @@ input,select,textarea {
     order: 1;
   }
 }
+
 /* Section 8 */
+
+
+/* Section 9 */
+.section-9{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 30px;
+}
+.section-9 .inner-item{
+  display: flex;
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 25px;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.section-9 .inner-item .inner-icon{
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background-color: #E7EDFF;
+  color: #396AFF;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+.section-9 .inner-item .inner-text{
+  color: var(--color-text);
+  font-size: 18px;
+  font-weight: 700;
+  max-width: calc(100% - 120px);
+}
+.section-9 .inner-item:hover .inner-text{
+  color: var(--color-primary);
+}
+
+@media (max-width:1199.98px){
+  .section-9{
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+@media (max-width:767.98px){
+  .section-9{
+    grid-template-columns: repeat(1,1fr);
+    gap: 20px;
+  }
+}
+/* Section 9 */
+
+/* section-10  */
+.section-10{
+  border: 1px solid #B9B9B9;
+  border-radius: 14px;
+  background-color: #fff;
+  padding: 80px;
+  text-align: center;
+}
+.section-10 .inner-image{
+  width: 390px;
+  height: auto;
+  margin-bottom: 60px;
+}
+.section-10 .inner-title{
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-top: 0;
+  margin-bottom: 30px;
+}
+.section-10 .inner-back{
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: #fff;
+  opacity: 0.9;
+  border-radius: 8px;
+  padding: 15px 104px;
+  font-size: 20px;
+  font-weight: 700;
+}
+.section-10 .inner-back:hover{
+  opacity: 1;
+}
+@media (max-width:767.98px){
+  .section-10{
+    padding: 40px 30px;
+  }
+  .section-10 .inner-image{
+    width: 60px;
+    margin-bottom: 30px;
+  }
+  .section-10 .inner-title{
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .section-10 .inner-back{
+    padding: 15px 40px;
+    font-size: 16px;
+  }
+}
+/* section-10  */

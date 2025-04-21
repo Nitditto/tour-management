@@ -1,0 +1,1 @@
+window.gtranslateSettings = {"default_language":"vi","wrapper_selector":".gtranslate_wrapper"}

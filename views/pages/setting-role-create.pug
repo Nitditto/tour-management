@@ -1,0 +1,39 @@
+extends ../layouts/default.pug
+
+block title 
+    title Tạo nhóm quyền
+block main 
+    h1.box-title Tạo nhóm quyền
+
+    //- Section-8 
+    .section-8 
+      form(action="")
+        .inner-group 
+            label(class="inner-label" for="name") Tên nhóm quyền  
+            input(type="text", name="name" id='name')
+        .inner-group 
+            label(class="inner-label" for="description") Mô tả ngắn  
+            input(type="text", name="description" id='description')  
+        .inner-group 
+            label(class="inner-label") Phân quyền
+            .inner-checkbox-list
+              .inner-checkbox-item
+                input(type="checkbox" id="permission-1" name="permissions" value="1")
+                label(for="permission-1") Xem trang Tổng quan
+              .inner-checkbox-item
+                input(type="checkbox" id="permission-2" name="permissions" value="2")
+                label(for="permission-2") Xem danh mục
+              .inner-checkbox-item
+                input(type="checkbox" id="permission-3" name="permissions" value="3")
+                label(for="permission-3") Tạo danh mục
+              .inner-checkbox-item
+                input(type="checkbox" id="permission-4" name="permissions" value="4")
+                label(for="permission-4") Sửa danh mục
+              .inner-checkbox-item
+                input(type="checkbox" id="permission-4" name="permissions" value="5")
+                label(for="permission-5") Xóa danh mục
+        .inner-button.inner-two-col
+            button Tạo mới
+      .inner-back 
+        a(href="#") Quay lại danh sách 
+    //- Section-8 
