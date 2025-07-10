@@ -27,7 +27,7 @@ block main
                 option(value="") Tạm dừng 
         .inner-group.inner-two-col
             label(class="inner-label" for="avatar") Ảnh đại diện
-            input(type="file" name="avatar" id='avatar' accept="image/*") 
+            input(type="file" name="avatar" id='avatar' accept="image/*" filepond-image) 
         .inner-group
             label(class="inner-label" ) Giá cũ
             .inner-input-list 
@@ -90,7 +90,7 @@ block main
             input(type="date" name="departureDate" id='departureDate') 
         .inner-group.inner-two-col 
             label(class="inner-label" for="information") Thông tin tour
-            textarea(name="information" id='information') 
+            textarea(name="information" id='information' textarea-mce) 
         .inner-group.inner-two-col 
             label(class="inner-label" for="information") Lịch trình tour
             .inner-shedule
@@ -105,18 +105,8 @@ block main
                     span.inner-schedule-button.inner-more
                       <i class="fa-solid fa-angle-down"></i>
                   .inner-schedule-body
-                    textarea 
-                .inner-schedule-item
-                  .inner-schedule-head 
-                    span.inner-schedule-button.inner-move
-                      <i class="fa-solid fa-up-down-left-right"></i>
-                    input(type="text")
-                    span.inner-schedule-button.inner-remove
-                      <i class="fa-solid fa-trash-can"></i>
-                    span.inner-schedule-button.inner-more
-                      <i class="fa-solid fa-angle-down"></i>
-                  .inner-schedule-body
-                    textarea 
+                    textarea(textarea-mce) 
+                
               div.inner-schedule-create  + Thêm lich trình
               
         .inner-button.inner-two-col

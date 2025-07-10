@@ -27,10 +27,10 @@ block main
                 option(value="") Tạm dừng 
         .inner-group.inner-two-col
             label(class="inner-label" for="avatar") Ảnh đại diện
-            input(type="file" name="avatar" id='avatar' accept="image/*") 
+            input(type="file" name="avatar" id='avatar' accept="image/*" filepond-image) 
         .inner-group.inner-two-col 
             label(class="inner-label" for="description") Mô tả
-            textarea(name="description" id='description') 
+            textarea(name="description" id='description' textarea-mce) 
         .inner-button.inner-two-col
             button Tạo mới
       .inner-back 
