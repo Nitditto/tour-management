@@ -70,8 +70,14 @@ textarea {
 
 .form-account .inner-group {
   margin-bottom: 30px;
+  position: relative;
 }
-
+.form-account .inner-group .just-validate-error-label{
+  position: absolute;
+  top: 104%;
+  left: 0;
+  font-size: 12px;
+}
 .form-account .inner-group .inner-label {
   display: block;
   margin-bottom: 15px;
@@ -107,8 +113,15 @@ textarea {
   display: flex;
   align-items: center;
   gap: 12px;
+  position: relative;
 }
-
+.form-account .inner-confirm .just-validate-error-label{
+  position: absolute;
+  top: 104%;
+  left: 0;
+  width: 100%;
+  font-size: 12px;
+}
 .form-account .inner-confirm .inner-check {
   width: 24px;
   height: 24px;
@@ -534,7 +547,11 @@ textarea {
 }
 
 .section-2 .inner-chart {
-  height: 273px;
+  height: 350px;
+}
+.section-2 .inner-chart canvas{
+  width: 100% !important;
+  height: 100% !important;
 }
 
 /* Section-2 */
@@ -1043,7 +1060,15 @@ textarea {
 .section-8 form .inner-two-col {
   grid-column: span 2;
 }
-
+.section-8 form .inner-group{
+  position: relative;
+}
+.section-8 form .inner-group .just-validate-error-label{
+  position: absolute;
+  top: 104%;
+  left: 0;
+  font-size: 12px;
+}
 .section-8 form .inner-group .inner-label {
   display: block;
   font-weight: 600;

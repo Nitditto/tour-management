@@ -1,3 +1,4 @@
+//- - var activePage = 'order'
 extends ../layouts/default.pug
 
 block title 
@@ -7,13 +8,13 @@ block main
 
     //- Section-8 
     .section-8
-      form
+      form(id='order-edit-form')
         .inner-group
             label(class="inner-label" for="fullName") Tên khách hàng
-            input(type="text" id="fullName" value="Lê Văn A")
+            input(type="text" name='fullName' id="fullName" value="Lê Văn A")
         .inner-group
             label(class="inner-label" for="phone") Số điện thoại
-            input(type="text" id="phone" value="0123456789")
+            input(type="text" name='phone' id="phone" value="0123456789")
         .inner-group.inner-two-col
             label(class="inner-label" for="note") Ghi chú
             textarea(id="note") Test...
@@ -68,5 +69,5 @@ block main
         .inner-button.inner-two-col 
             button Cập nhật 
       .inner-back 
-        a(href="#") Quay lại danh sách 
+        a(href="order-list.html") Quay lại danh sách 
     //- Section-8 

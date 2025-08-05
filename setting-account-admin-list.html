@@ -3,7 +3,7 @@
   <head> 
     <meta charset="UTF-8"/>
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Quản lý người dùng</title>
+    <title>Tài khoản quản trị</title>
     <script src="https://kit.fontawesome.com/6aac58368b.js" crossorigin="anonymous"></script>
     <link href="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.css" rel="stylesheet"/>
     <link rel="stylesheet" href="assets/css/style.css"/>
@@ -29,23 +29,23 @@
     </header>
     <nav class="sider"> 
       <ul class="inner-menu"> 
-        <li> <a class="active" href="#"><i class="fa-solid fa-gauge-high"></i>Tổng quan</a></li>
-        <li> <a href="#"><i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục</a></li>
-        <li> <a href="#"><i class="fa-solid fa-table-list"></i>Quản lý tour</a></li>
-        <li> <a href="#"><i class="fa-solid fa-list-check"></i>Quản lý đơn hàng</a></li>
-        <li> <a href="#"><i class="fa-solid fa-user"></i>Quản lý người dùng</a></li>
-        <li> <a href="#"><i class="fa-solid fa-user-group"></i>Thông tin liên hệ</a></li>
+        <li> <a href="dashboard.html" data-page="dashboard"><i class="fa-solid fa-gauge-high"></i>Tổng quan</a></li>
+        <li> <a href="category-list.html" data-page="categories"><i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục</a></li>
+        <li> <a href="tour-list.html" data-page="tours"><i class="fa-solid fa-table-list"></i>Quản lý tour</a></li>
+        <li> <a href="order-list.html" data-page="order"><i class="fa-solid fa-list-check"></i>Quản lý đơn hàng</a></li>
+        <li> <a href="user-list.html" data-page="users"><i class="fa-solid fa-user"></i>Quản lý người dùng</a></li>
+        <li> <a href="contact-list.html" data-page="contacts"><i class="fa-solid fa-user-group"></i>Thông tin liên hệ</a></li>
       </ul>
       <hr/>
       <ul class="inner-menu"> 
-        <li> <a href="#"><i class="fa-solid fa-gear"></i>Cài đặt chung</a></li>
-        <li> <a href="#"><i class="fa-solid fa-user"></i>Thông tin cá nhân</a></li>
-        <li> <a class="inner-logout" href="#"><i class="fa-solid fa-power-off"></i>Đăng xuất</a></li>
+        <li> <a href="setting-list.html" data-page="settings"><i class="fa-solid fa-gear"></i>Cài đặt chung</a></li>
+        <li> <a href="profile-edit.html" data-page="profile"><i class="fa-solid fa-user"></i>Thông tin cá nhân</a></li>
+        <li> <a class="inner-logout" href="login.html" data-page=""><i class="fa-solid fa-power-off"></i>Đăng xuất</a></li>
       </ul>
     </nav>
     <div class="sider-overlay"></div>
     <main class="main"> 
-      <h1 class="box-title">Quản lý người dùng</h1>
+      <h1 class="box-title">Tài khoản quản trị</h1>
       <div class="section-4"> 
         <div class="inner-wrap"> 
           <div class="inner-item inner-label"><i class="fa-solid fa-filter"></i> Bộ lọc</div>
@@ -89,7 +89,7 @@
              <i class="fa-solid fa-magnifying-glass"></i>
             <input type="text" placeholder="Tìm kiếm"/>
           </div>
-          <div class="inner-button-create"> <a href="#">+ Tạo mới</a></div>
+          <div class="inner-button-create"> <a href="setting-account-admin-create.html">+ Tạo mới</a></div>
         </div>
       </div>
       <div class="section-6"> 
@@ -141,11 +141,13 @@
       </div>
     </main>
     <div class="gtranslate_wrapper"></div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.0/dist/chart.umd.min.js"></script>
     <script src="https://unpkg.com/filepond-plugin-file-validate-type/dist/filepond-plugin-file-validate-type.js"></script>
     <script src="https://unpkg.com/filepond-plugin-image-preview/dist/filepond-plugin-image-preview.js"></script>
     <script src="https://unpkg.com/filepond@^4/dist/filepond.js"></script>
     <script src="https://cdn.gtranslate.net/widgets/latest/float.js" defer="defer"></script>
     <script src="https://cdn.jsdelivr.net/npm/sortablejs@1.15.6/Sortable.min.js"></script>
+    <script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
     <script src="assets/js/script.js"></script>
   </body>
 </html>

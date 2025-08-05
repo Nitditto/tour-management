@@ -7,7 +7,7 @@ block main
 
     //- Section-8 
     .section-8 
-      form(action="")
+      form(id="profile-edit-form")
         .inner-group 
             label(class="inner-label" for="fullName") Họ tên
             input(type="text", name="fullName" id='fullName')
@@ -19,18 +19,18 @@ block main
             input(type="text", name="phone" id='phone')
         .inner-group 
             label(class="inner-label" for="positionCompany") Chức vụ
-            input(type="text", name="positionCompany" id='positionCompany')
+            input(type="text", name="positionCompany" id='positionCompany' value='Giám đốc' readonly)
         .inner-group 
             label(class="inner-label" for="role") Nhóm quyền 
             input(type="text", name="role" id="role" value="Quản trị viên" readonly)
-            select(name="role" id='role') 
-                option(value="") Quản trị viên
-                option(value="") Quản lý sản phẩm
+            //- select(name="role" id='role') 
+            //-     option(value="") Quản trị viên
+            //-     option(value="") Quản lý sản phẩm
         .inner-group.inner-two-col
             label(class="inner-label" for="avatar") Ảnh đại diện
             input(type="file" name="avatar" id='avatar' accept="image/*" filepond-image)
         .inner-button.inner-two-col
             button Cập nhật
       .inner-back 
-        a(href="#") Đổi mật khẩu
+        a(href="profile-change-password.html") Đổi mật khẩu
     //- Section-8 

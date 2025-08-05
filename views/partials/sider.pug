@@ -1,23 +1,23 @@
 nav.sider 
       ul.inner-menu 
         li 
-          a(href="#" class="active") <i class="fa-solid fa-gauge-high"></i>Tổng quan
+          a(href="dashboard.html" data-page="dashboard" class=(activePage === 'dashboard' ? 'active' : '')) <i class="fa-solid fa-gauge-high"></i>Tổng quan
         li 
-          a(href="#") <i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục
+          a(href="category-list.html" data-page="categories" class=(activePage === 'categories' ? 'active' : '')) <i class="fa-solid fa-table-cells-large"></i>Quản lý danh mục
         li 
-          a(href="#") <i class="fa-solid fa-table-list"></i>Quản lý tour
+          a(href="tour-list.html" data-page="tours" class=(activePage === 'tours' ? 'active' : '')) <i class="fa-solid fa-table-list"></i>Quản lý tour
         li 
-          a(href="#") <i class="fa-solid fa-list-check"></i>Quản lý đơn hàng
+          a(href="order-list.html" data-page="order" class=(activePage === 'order' ? 'active' : '')) <i class="fa-solid fa-list-check"></i>Quản lý đơn hàng
         li 
-          a(href="#") <i class="fa-solid fa-user"></i>Quản lý người dùng
+          a(href="user-list.html" data-page="users" class=(activePage === 'users' ? 'active' : '')) <i class="fa-solid fa-user"></i>Quản lý người dùng
         li 
-          a(href="#") <i class="fa-solid fa-user-group"></i>Thông tin liên hệ
+          a(href="contact-list.html" data-page="contacts" class=(activePage === 'contacts' ? 'active' : '')) <i class="fa-solid fa-user-group"></i>Thông tin liên hệ
       hr
       ul.inner-menu 
         li 
-          a(href="#") <i class="fa-solid fa-gear"></i>Cài đặt chung
+          a(href="setting-list.html" data-page="settings" class=(activePage === 'settings' ? 'active' : '')) <i class="fa-solid fa-gear"></i>Cài đặt chung
         li 
-          a(href="#") <i class="fa-solid fa-user"></i>Thông tin cá nhân
+          a(href="profile-edit.html" data-page="profile" class=(activePage === 'profile' ? 'active' : '')) <i class="fa-solid fa-user"></i>Thông tin cá nhân
         li 
-          a(href="#" class='inner-logout') <i class="fa-solid fa-power-off"></i>Đăng xuất
+          a(href="login.html" data-page="" class='inner-logout') <i class="fa-solid fa-power-off"></i>Đăng xuất
 .sider-overlay
