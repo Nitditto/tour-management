@@ -4,7 +4,7 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "build": "pug ./views/pages -o public"
+    "build": "npx pug ./views/pages -o public"
   },
   "dependencies": {
     "pug": "^3.0.2"
