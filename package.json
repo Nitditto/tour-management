@@ -4,10 +4,10 @@
   "main": "index.js",
   "license": "MIT",
   "scripts": {
-    "build": "npx pug ./views/pages -o public"
+    "start": "pug -w ./views/pages -o ./ -P"
   },
   "dependencies": {
-    "pug": "^3.0.2"
+    "pug-cli": "^1.0.0-alpha6"
   },
   "repository": "https://gitlab.com/kh-a-h-c-fe-t2-2025/project-2-f2-25.git",
   "author": "Văn Trường <txuan4461@gmail.com>"
